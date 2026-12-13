@@ -1,1 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="author" content="Nathaniel Siedschlag">
+        <meta name="description" content="Project Content Page">
+        <title>Tipping Calculator</title>
+        <link rel="stylesheet" href="css/styles.css">
+        <script defer src="js/script.js"></script>
+    </head>
 
+    <body>
+        <header>
+            Tipping Calculator
+        </header>
+        <main>
+            <nav>
+                <ul>
+                    <li><a href="index.html" title="Instructions for Using This Page">Homepage</a></li>
+                    <li><a href="tool.html" title="You're already here!">Calculator</a></li>
+                </ul>
+            </nav>
+            <h1>Calculator</h1>
+            <p>This is the calculator for finding how much you should leave as a tip. Fill out the fields to match your situation, then press "Calculate".</p>
+            <div class="billEntry">
+                <label>Enter the amount of the bill here: $</label>
+                <input
+                    type="number"
+                    min="0"
+                    required
+                    id="billField"
+                    class="billField">
+            </div>
+            <div class="tipEntry">
+                <label>Enter the percent you'd like to give as a tip: </label>
+                <input
+                    type="number"
+                    min="0"
+                    required
+                    id="tipField"
+                    class="tipField">%
+            </div>
+            <div class="peopleField">
+                <lable>Number of People Splitting Tip: </lable>
+                <select>
+                    <optgroup label="Please Select">
+                        <option>Only 1 person leaving tip</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                        <option>10</option>
+                    </optgroup>
+                </select>
+            </div>
+            <button id="calculate">Calculate</button>
+            <p class="result"></p>
+        </main>
+    </body>
+</html>
