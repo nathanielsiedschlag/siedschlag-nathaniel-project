@@ -1,1 +1,88 @@
+/* Note to Self: id is #; class is . */
+body {
+    background-color: rgb(221, 223, 203);
+    padding: 0.25rem;
+}
 
+header {
+    text-align: center;
+    font-size: 3.5rem;
+    color: rgb(6, 155, 218);
+    font-family: Verdana, sans-serif;
+    
+}
+
+main {
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    border: .5em solid blue;
+    border-radius: 1rem;
+    max-width: 150rem;
+}
+
+p {
+    font-size: 1.25rem;
+    padding: 1rem;
+}
+
+h1 {
+    margin-top: 5rem;
+    border-bottom: .35rem dotted gray;
+    text-align: center;
+}
+
+h2 {
+    padding: .5rem;
+}
+
+h3 {
+    padding-left: 2rem;
+    text-decoration: dotted underline;
+}
+
+.important{
+    text-decoration: rgb(0, 174, 255) underline;
+}
+
+ul > li {
+    font-size: 1.1rem;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+label {
+    margin-left: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.result {
+    font-size: 3rem;
+}
+
+/* I cannot for the life of me figure out flexboxes. */
+
+nav {
+    border: 5px solid black;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+}
+
+.flex-container {
+    flex-direction: row;
+}
+
+.flex-item {
+   border: 3px dotted green;
+   border-radius: 5px;
+   background-color: rgb(96 139 168 / 0.2);
+   padding: 1em;
+   flex-direction: row;
+}

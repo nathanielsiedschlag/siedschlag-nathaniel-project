@@ -14,16 +14,16 @@
         </header>
         <main>
             <nav>
-                <ul>
-                    <li><a href="index.html" title="You're already here!">Homepage</a></li>
-                    <li><a href="tool.html" title="Calculating Page">Calculator</a></li>
-                </ul>
+                <div class="flex-container">
+                    <div class="flex-item"><a href="index.html" title="You're already here!">Homepage</a></div>
+                    <div class="flex-item"><a href="tool.html" title="Calculating Page">Calculator</a></div>
+                </div>
             </nav>
+            <h1>Home</h1>
             <audio controls muted preload="auto">
                 <source src="broken-link-path.mp3">
             </audio>
-            <h1>About</h1>
-            <p>This is the homepage for the tipping calculator! Here, you can learn about different functions of the tipping calculator.</p>
+            <p class="important">This is the homepage for the tipping calculator! Here, you can learn about different functions of the tipping calculator.</p>
             <p><em>What is this tool for?</em>
                 <q cite="https://en.wikipedia.org/wiki/Gratuity">A gratuity (often called a tip) is a sum of money customarily given by a customer to certain service sector workers such as hospitality for the service they have performed, in addition to the basic price of the service</q> 
              - <a href="https://en.wikipedia.org/wiki/Gratuity" title="Wikipedia article documenting the practice of tipping"><cite>Wikipedia (accessed <time datetime="2026-12-12">12/12/2026</time>)</cite></a>. This page lets you calculate how much money you should leave as a tip after eating at a resutant.</p>
@@ -35,7 +35,7 @@
                     <li>Easily entering different tipping amounts</li>
                     <li>Dividing a tip among several diners</li>
                 </ul>
-            <h2>How to Use</h2>
+            <h2 class="important">How to Use</h2>
             <p>The tipping calculator contains three fields for entry.</p>
             <h3>1. Bill</h3>
             <p>The first one is for the bill: here, you can enter the total bill for your tip to be calculated off of. Enter your bill in dollars, and use decimals to express cents. <strong>Only numerical values are allowed in this field.</strong></p>

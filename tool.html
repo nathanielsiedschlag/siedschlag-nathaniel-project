@@ -15,10 +15,10 @@
         </header>
         <main>
             <nav>
-                <ul>
-                    <li><a href="index.html" title="Instructions for Using This Page">Homepage</a></li>
-                    <li><a href="tool.html" title="You're already here!">Calculator</a></li>
-                </ul>
+                <div class="flex-container">
+                    <div class="flex-item"><a href="index.html" title="You're already here!">Homepage</a></div>
+                    <div class="flex-item"><a href="tool.html" title="Calculating Page">Calculator</a></div>
+                </div>
             </nav>
             <h1>Calculator</h1>
             <p>This is the calculator for finding how much you should leave as a tip. Fill out the fields to match your situation, then press "Calculate".</p>
@@ -41,7 +41,7 @@
                     class="tipField">%
             </div>
             <div class="peopleField">
-                <lable>Number of People Splitting Tip: </lable>
+                <label>Number of People Splitting Tip: </label>
                 <select>
                     <optgroup label="Please Select">
                         <option>Only 1 person leaving tip</option>
