@@ -66,7 +66,7 @@ label {
     font-size: 3rem;
 }
 
-/* I cannot for the life of me figure out flexboxes. */
+/* I cannot figure out how to make the flexboxes. */
 
 nav {
     border: 5px solid black;
@@ -86,3 +86,5 @@ nav {
    padding: 1em;
    flex-direction: row;
 }
+
+/* I put "flex-direction: row" in all three and none of them put them in a row. */
