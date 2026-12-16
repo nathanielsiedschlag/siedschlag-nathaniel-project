@@ -40,6 +40,11 @@ h3 {
     text-decoration: dotted underline;
 }
 
+footer {
+    font-size: 1.1rem;
+    padding: 1rem;
+}
+
 .important{
     text-decoration: rgb(0, 174, 255) underline;
 }
