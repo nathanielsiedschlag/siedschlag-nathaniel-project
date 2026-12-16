@@ -66,18 +66,12 @@ label {
     font-size: 3rem;
 }
 
-/* I cannot figure out how to make the flexboxes. */
-
 nav {
     border: 5px solid black;
     display: flex;
-    justify-content: space-evenly;
     flex-direction: row;
+    flex-flow:row wrap;
 }
-
-/* .flex-container {
-    flex-direction: column;
-} */
 
 .flex-item {
    border: 3px dotted green;
@@ -85,6 +79,7 @@ nav {
    background-color: rgb(96 139 168 / 0.2);
    padding: 1em;
    flex-wrap: wrap;
+   flex: 1;
+   font-size: 1.5em;
+   text-align: center;
 }
-
-/* I put "flex-direction: row" in all three and none of them put them in a row. */
