@@ -75,16 +75,16 @@ nav {
     flex-direction: row;
 }
 
-.flex-container {
-    flex-direction: row;
-}
+/* .flex-container {
+    flex-direction: column;
+} */
 
 .flex-item {
    border: 3px dotted green;
    border-radius: 5px;
    background-color: rgb(96 139 168 / 0.2);
    padding: 1em;
-   flex-direction: row;
+   flex-wrap: wrap;
 }
 
 /* I put "flex-direction: row" in all three and none of them put them in a row. */
