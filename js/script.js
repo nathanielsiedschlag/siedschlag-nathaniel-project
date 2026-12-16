@@ -8,9 +8,10 @@ function runTool(){
 
     if(bill < 0 || tip < 0){
         result.textContent = "You can't have negative values!"
-    }
-    //The above "result" in "result.textContent" is being detected as a variable and not an element class...
+    }else{
 
+    }
+    
 }
 
 calculate.addEventListener("click", runTool);

@@ -22,25 +22,23 @@
             </nav>
             <h1>Calculator</h1>
             <p>This is the calculator for finding how much you should leave as a tip. Fill out the fields to match your situation, then press "Calculate".</p>
-            <div class="billEntry">
+            <div>
                 <label>Enter the amount of the bill here: $</label>
                 <input
                     type="number"
                     min="0"
                     required
-                    id="billField"
-                    class="billField">
+                    id="billField">
             </div>
-            <div class="tipEntry">
+            <div>
                 <label>Enter the percent you'd like to give as a tip: </label>
                 <input
                     type="number"
                     min="0"
                     required
-                    id="tipField"
-                    class="tipField">%
+                    id="tipField">%
             </div>
-            <div id="peopleField" class ="peopleField">
+            <div>
                 <label>Number of People Splitting Tip: </label>
                 <select>
                     <optgroup label="Please Select">
@@ -59,7 +57,7 @@
                 </select>
             </div>
             <button id="calculate">Calculate</button>
-            <p class="result"></p>
+            <p id="result"></p>
         </main>
     </body>
 </html>
